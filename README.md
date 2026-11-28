@@ -19,7 +19,7 @@ skills/creative-director/
 ## Install
 
 ```bash
-git clone https://github.com/<you>/creative-director
+git clone https://github.com/maxnguyen4work-hash/creative-director
 cp -r creative-director/skills/creative-director ~/.claude/skills/
 ```
 
