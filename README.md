@@ -26,3 +26,7 @@ cp -r creative-director/skills/creative-director ~/.claude/skills/
 Then in Claude Code type `/creative-director`, or ask "make me a reel about …".
 
 The roster refers to other skills by name, such as editorial-film-edit, storyboard and Remotion skills. The Creative Director routes only to the ones you have installed, so edit `references/roster.md` to match your setup.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
